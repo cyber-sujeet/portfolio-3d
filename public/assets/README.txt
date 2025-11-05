@@ -1,0 +1,1 @@
+Put your assets here: avatar.glb, *.webp images (<= 2–5 MB).

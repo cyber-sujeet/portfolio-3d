@@ -1,0 +1,40 @@
+
+:root{
+  --bg:#030313;
+  --card:#071021;
+  --accent:#00ffd0;
+  --glass: rgba(255,255,255,0.03);
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0;background:linear-gradient(180deg,#000012,#05051a);font-family:Inter,system-ui,Arial}
+.app{display:flex;flex-direction:column;min-height:100vh}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;position:fixed;width:100%;z-index:10;backdrop-filter: blur(10px)}
+.nav .logo{font-weight:800;color:var(--accent);letter-spacing:0.5px}
+.nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+.nav a{color:#9fb3c5;text-decoration:none}
+.nav .active a{color:var(--accent)}
+
+.canvas-wrap{position:fixed;inset:0;z-index:0;pointer-events:none}
+.content{position:relative;z-index:5;padding-top:76px;max-width:1200px;margin:0 auto;padding:90px 20px}
+
+.page{min-height:70vh;padding:40px;background:transparent}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.015));padding:2rem;border-radius:16px;backdrop-filter: blur(8px);box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.landing h1{font-size:2.2rem;color:white;margin:0}
+.subtitle{color:#8fdeda;margin-top:0.25rem}
+.cta{margin-top:1.5rem;display:flex;gap:0.8rem;flex-wrap:wrap}
+.btn{background:var(--accent);padding:0.7rem 1.1rem;border-radius:10px;color:#001;border:none;text-decoration:none;font-weight:600}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.08);color:#9fb3c5}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--card);border-radius:12px;padding:1rem;display:flex;gap:1rem;align-items:flex-start;border:1px solid rgba(255,255,255,0.05)}
+.thumb-placeholder{height:120px;width:160px;background:linear-gradient(135deg,#050530,#01030a);display:flex;align-items:center;justify-content:center;border-radius:8px;color:#6efbd9}
+.card h3{margin:0 0 .25rem 0}
+.tags{margin-top:0.6rem}
+.tag{display:inline-block;background:#0d2530;padding:0.2rem 0.5rem;border-radius:6px;margin-right:0.4rem;color:#7ee9d6;font-size:0.8rem}
+
+.timeline{display:grid;gap:1rem}
+.tl-item{background:var(--card);padding:1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.05)}
+.link{color:var(--accent);text-decoration:none}
+.notice{opacity:.8;font-size:.95rem}
